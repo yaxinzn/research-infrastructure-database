@@ -1,0 +1,11 @@
+# Papers that share foundational references with the based paper.
+# Structure:
+# - slug: <based-paper-slug>
+#   foundational_refs:
+#     - ""
+#   papers:
+#     - citation: ""
+#       link: ""
+#       why_related: ""
+#       shared_refs: [""]
+#       tags: ["", ""]

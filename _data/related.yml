@@ -1,0 +1,9 @@
+# Recent related papers, keyed by based paper slug.
+# Structure:
+# - slug: <based-paper-slug>
+#   papers:
+#     - citation: ""
+#       link: ""
+#       contribution: ""
+#       relation_to_based: ""
+#       tags: ["", ""]

@@ -1,0 +1,7 @@
+# Based papers (spines of the database)
+# Add entries with scripts/add_based_paper.sh or by editing YAML directly.
+#
+# Fields:
+# - slug, title, journal, year, research_question, model_and_id
+# - main_findings: [..]
+# - main_methods: [{method, core_logic}]
